@@ -12,5 +12,5 @@ def root():
 @app.get("/health", status_code=status.HTTP_200_OK)
 def health():
     return {
-        "status": "Server Online"
+        "status": "Server Online what's up bro??"
     }
