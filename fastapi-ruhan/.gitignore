@@ -20,7 +20,12 @@ dist/
 
 # ei gula push kora jabe na!
 
-# .venv/
+.venv/
 # __pycache__/
+# *.pyc
+
 # .env
 # .pytest_cache/
+
+.idea/
+.vscode/

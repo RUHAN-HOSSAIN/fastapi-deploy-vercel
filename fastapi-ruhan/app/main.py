@@ -1,16 +1,18 @@
-from fastapi import FastAPI, status
+from fastapi import FastAPI
+from app.api.router import api_router
 
-app = FastAPI()
+app = FastAPI(
+    title="AI Hackathon API",
+    description="Backend API for AI Hackathon",
+    version="1.0.0"
+)
+
+# Register all API routes
+app.include_router(api_router)
+
 
 @app.get("/")
-def root():
+def home():
     return {
-        "message": "Hello from Ruhan",
-        "welcome": "Welcome to the Hackathon"
-    }
-
-@app.get("/health", status_code=status.HTTP_200_OK)
-def health():
-    return {
-        "status": "Server Online what's up bro??"
+        "message": "Welcome to AI Hackathon API"
     }
