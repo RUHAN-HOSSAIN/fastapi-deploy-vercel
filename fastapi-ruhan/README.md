@@ -3,6 +3,7 @@
 
 
 1. Heading — বড় Title
+
 # Main Title
 ## Section Title
 ### Subsection
@@ -12,12 +13,14 @@
 
 
 2. Bold, Italic, Strikethrough
+
 **Bold Text**
 *Italic Text*
 ~~Deleted Text~~
 
 
 3. Table
+
 | Technology | Purpose |
 |---|---|
 | Python | Programming |
@@ -26,6 +29,7 @@
 
 
 4. Bullet & Numbered List
+
 - FastAPI
 - Pydantic
 - Uvicorn
@@ -37,6 +41,7 @@
 
 
 5. Code Block
+
 ```python
 from fastapi import FastAPI
 

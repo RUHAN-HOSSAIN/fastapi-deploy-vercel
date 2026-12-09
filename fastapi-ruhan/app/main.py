@@ -1,5 +1,4 @@
 from fastapi import FastAPI
-from app.api.router import api_router
 
 app = FastAPI(
     title="AI Hackathon API",
@@ -7,12 +6,15 @@ app = FastAPI(
     version="1.0.0"
 )
 
-# Register all API routes
-app.include_router(api_router)
-
-
 @app.get("/")
 def home():
+    return {"message": "Welcome to AI Hackathon API"}
+
+
+@app.api_route("/health", methods=["GET", "HEAD"])
+def health_check():
     return {
-        "message": "Welcome to AI Hackathon API"
+        "status": "healthy",
+        "message": "API is running successfully.",
+        "name": "Ruhan Hossain"
     }
